@@ -1,0 +1,9 @@
+{
+  "name": "kasgd-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static website for the Kenya Alliance for Sexual and Gender Diversity",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

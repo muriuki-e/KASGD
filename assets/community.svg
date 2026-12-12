@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="title desc">
+  <title id="title">Connected community illustration</title>
+  <desc id="desc">A diverse group of people connected through colorful circles.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7f3ec"/><stop offset="1" stop-color="#dff1ef"/></linearGradient></defs>
+  <circle cx="320" cy="320" r="292" fill="url(#bg)"/>
+  <circle cx="320" cy="320" r="205" fill="none" stroke="#168c89" stroke-width="3" stroke-dasharray="10 12"/>
+  <circle cx="320" cy="320" r="137" fill="#35245d"/>
+  <path d="M320 276c41 0 74 33 74 74v62H246v-62c0-41 33-74 74-74Z" fill="#e2b65b"/>
+  <circle cx="320" cy="236" r="62" fill="#f0c5a8"/>
+  <path d="M263 231c2-58 92-86 120-20-30-11-54-9-75 8-12 10-27 15-45 12Z" fill="#24183f"/>
+  <g fill="#fff"><circle cx="136" cy="178" r="50"/><circle cx="504" cy="178" r="50"/><circle cx="126" cy="476" r="50"/><circle cx="514" cy="476" r="50"/></g>
+  <g fill="#f0c5a8"><circle cx="136" cy="160" r="24"/><circle cx="504" cy="160" r="24"/><circle cx="126" cy="458" r="24"/><circle cx="514" cy="458" r="24"/></g>
+  <g fill="#168c89"><path d="M82 252c0-38 24-60 54-60s54 22 54 60v38H82v-38Z"/><path d="M450 252c0-38 24-60 54-60s54 22 54 60v38H450v-38Z"/></g>
+  <g fill="#e2b65b"><path d="M72 550c0-38 24-60 54-60s54 22 54 60v38H72v-38Z"/><path d="M460 550c0-38 24-60 54-60s54 22 54 60v38H460v-38Z"/></g>
+  <g fill="none" stroke="#35245d" stroke-width="7" stroke-linecap="round"><path d="M176 194 253 250"/><path d="M464 194 387 250"/><path d="M170 452 251 397"/><path d="M470 452 389 397"/></g>
+  <circle cx="320" cy="75" r="22" fill="#e2b65b"/><circle cx="563" cy="320" r="22" fill="#168c89"/><circle cx="320" cy="565" r="22" fill="#35245d"/><circle cx="77" cy="320" r="22" fill="#e2b65b"/>
+</svg>

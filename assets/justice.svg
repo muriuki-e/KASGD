@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="title desc">
+  <title id="title">Justice and dignity illustration</title>
+  <desc id="desc">Balanced paths meeting in a strong central circle.</desc>
+  <circle cx="320" cy="320" r="285" fill="#f7f3ec"/>
+  <path d="M165 490c18-79 77-148 155-184 78 36 137 105 155 184" fill="#dff1ef"/>
+  <circle cx="320" cy="259" r="91" fill="#35245d"/>
+  <path d="M276 247c0-52 88-73 110-18-31-7-60 2-80 25-8 9-18 7-30-7Z" fill="#24183f"/>
+  <circle cx="320" cy="244" r="41" fill="#f0c5a8"/>
+  <path d="M239 443c5-81 35-124 81-124s76 43 81 124" fill="#e2b65b"/>
+  <path d="M160 182h320" stroke="#168c89" stroke-width="15" stroke-linecap="round"/>
+  <path d="M320 118v64" stroke="#168c89" stroke-width="15" stroke-linecap="round"/>
+  <path d="M183 182l-39 104h78l-39-104Zm274 0-39 104h78l-39-104Z" fill="#fff" stroke="#35245d" stroke-width="8"/>
+  <path d="M132 287c16 40 43 58 51 58s35-18 51-58m162 0c16 40 43 58 51 58s35-18 51-58" fill="#e2b65b" stroke="#35245d" stroke-width="7"/>
+  <circle cx="112" cy="112" r="24" fill="#e2b65b"/><circle cx="528" cy="112" r="24" fill="#168c89"/><circle cx="104" cy="522" r="24" fill="#35245d"/><circle cx="536" cy="522" r="24" fill="#e2b65b"/>
+</svg>

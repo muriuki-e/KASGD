@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="title desc">
+  <title id="title">Wellbeing and growth illustration</title>
+  <desc id="desc">People supporting one another beneath a growing tree.</desc>
+  <circle cx="320" cy="320" r="285" fill="#dff1ef"/>
+  <path d="M320 516V230" stroke="#35245d" stroke-width="30" stroke-linecap="round"/>
+  <path d="M321 291c-62-79-132-85-185-55 44 74 105 91 185 55Zm0 44c65-79 135-84 188-53-46 72-108 88-188 53Z" fill="#168c89"/>
+  <circle cx="320" cy="191" r="84" fill="#e2b65b"/>
+  <g fill="#35245d"><circle cx="146" cy="417" r="43"/><circle cx="494" cy="417" r="43"/></g>
+  <g fill="#f0c5a8"><circle cx="146" cy="400" r="26"/><circle cx="494" cy="400" r="26"/></g>
+  <path d="M66 526c5-79 31-117 80-117s75 38 80 117m268 0c-5-79-31-117-80-117s-75 38-80 117" fill="#fff" stroke="#35245d" stroke-width="10"/>
+  <path d="M186 515c31-39 65-65 134-65s103 26 134 65" fill="none" stroke="#e2b65b" stroke-width="25" stroke-linecap="round"/>
+  <circle cx="320" cy="392" r="53" fill="#f0c5a8"/>
+  <path d="M273 382c4-50 76-70 98-17-30-8-49-3-68 15-11 10-21 11-30 2Z" fill="#24183f"/>
+  <path d="M262 512c5-69 24-102 58-102s53 33 58 102" fill="#168c89"/>
+</svg>
