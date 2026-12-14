@@ -247,17 +247,11 @@ p {
   flex: 0 0 auto;
   color: var(--purple);
 }
-.brand-mark {
+.brand-logo {
   width: 42px;
   height: 42px;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  color: var(--white);
-  background: var(--purple);
-  font-family: "Manrope", sans-serif;
-  font-size: 1.25rem;
-  font-weight: 800;
+  flex: 0 0 auto;
+  object-fit: contain;
 }
 .brand strong {
   display: block;
@@ -1525,7 +1519,7 @@ footer a:hover {
   .site-header {
     min-height: 70px;
   }
-  .brand-mark {
+  .brand-logo {
     width: 37px;
     height: 37px;
   }
