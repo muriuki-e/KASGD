@@ -28,6 +28,7 @@ const pageRoutes = {
   '/membership': '/membership.html',
   '/partners': '/partners.html',
   '/contact': '/contact.html',
+  '/photo-credits': '/photo-credits.html',
 };
 
 function sendText(response, status, message) {

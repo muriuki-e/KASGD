@@ -97,11 +97,10 @@ reduceMotionControl.addEventListener('change', () => {
 const heroSlides = Array.from(document.querySelectorAll('.hero-home-slide'));
 const heroSlideLabel = document.querySelector('.hero-art-label');
 const heroLabels = [
-  'Kenya · Community · Solidarity',
-  'Care · Wellbeing · Belonging',
-  'Rights · Justice · Equality',
-  'Community · Dialogue · Solidarity',
-  'Learning · Leadership · Inclusion',
+  'Illustrative photo · Community dialogue',
+  'Illustrative photo · Human rights training',
+  'Illustrative photo · African community workshop',
+  'Illustrative photo · Community meeting',
 ];
 
 if (heroSlides.length > 1) {

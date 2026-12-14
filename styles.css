@@ -1009,6 +1009,10 @@ p {
   overflow: hidden;
   background: var(--purple-dark);
 }
+.page-hero-single {
+  min-height: 340px;
+  grid-template-columns: 1fr;
+}
 .page-hero::before, .page-hero::after {
   position: absolute;
   right: 5%;
@@ -1437,6 +1441,37 @@ footer a:hover {
   border-top: 1px solid rgba(255,255,255,.14);
   color: rgba(255,255,255,.48);
   font-size: .7rem;
+}
+.copyright a {
+  display: inline-block;
+  margin-left: .5rem;
+  color: rgba(255,255,255,.72);
+}
+.copyright a:hover {
+  color: var(--white);
+}
+.photo-credit-content > p {
+  max-width: 760px;
+}
+.photo-credit-list {
+  max-width: 900px;
+  margin: 2rem 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+  list-style: none;
+}
+.photo-credit-list li {
+  padding: 1.5rem;
+  border-left: 4px solid var(--gold);
+  background: var(--white);
+}
+.photo-credit-list p {
+  margin: .6rem 0 0;
+}
+.photo-credit-list a {
+  color: var(--teal);
+  font-weight: 700;
 }
 @media (max-width: 1200px) {
   .site-header {

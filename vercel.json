@@ -14,7 +14,8 @@
     { "source": "/advocacy.html", "destination": "/advocacy", "permanent": true },
     { "source": "/membership.html", "destination": "/membership", "permanent": true },
     { "source": "/partners.html", "destination": "/partners", "permanent": true },
-    { "source": "/contact.html", "destination": "/contact", "permanent": true }
+    { "source": "/contact.html", "destination": "/contact", "permanent": true },
+    { "source": "/photo-credits.html", "destination": "/photo-credits", "permanent": true }
   ],
   "rewrites": [
     { "source": "/home", "destination": "/index.html" },
@@ -27,6 +28,7 @@
     { "source": "/advocacy", "destination": "/advocacy.html" },
     { "source": "/membership", "destination": "/membership.html" },
     { "source": "/partners", "destination": "/partners.html" },
-    { "source": "/contact", "destination": "/contact.html" }
+    { "source": "/contact", "destination": "/contact.html" },
+    { "source": "/photo-credits", "destination": "/photo-credits.html" }
   ]
 }
