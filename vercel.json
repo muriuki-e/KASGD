@@ -1,5 +1,32 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "outputDirectory": "."
+  "outputDirectory": ".",
+  "redirects": [
+    { "source": "/", "destination": "/home", "permanent": true },
+    { "source": "/index.html", "destination": "/home", "permanent": true },
+    { "source": "/about.html", "destination": "/about", "permanent": true },
+    { "source": "/programs.html", "destination": "/programs", "permanent": true },
+    { "source": "/approach.html", "destination": "/approach", "permanent": true },
+    { "source": "/governance.html", "destination": "/governance", "permanent": true },
+    { "source": "/rights.html", "destination": "/rights", "permanent": true },
+    { "source": "/health.html", "destination": "/health", "permanent": true },
+    { "source": "/advocacy.html", "destination": "/advocacy", "permanent": true },
+    { "source": "/membership.html", "destination": "/membership", "permanent": true },
+    { "source": "/partners.html", "destination": "/partners", "permanent": true },
+    { "source": "/contact.html", "destination": "/contact", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/home", "destination": "/index.html" },
+    { "source": "/about", "destination": "/about.html" },
+    { "source": "/programs", "destination": "/programs.html" },
+    { "source": "/approach", "destination": "/approach.html" },
+    { "source": "/governance", "destination": "/governance.html" },
+    { "source": "/rights", "destination": "/rights.html" },
+    { "source": "/health", "destination": "/health.html" },
+    { "source": "/advocacy", "destination": "/advocacy.html" },
+    { "source": "/membership", "destination": "/membership.html" },
+    { "source": "/partners", "destination": "/partners.html" },
+    { "source": "/contact", "destination": "/contact.html" }
+  ]
 }

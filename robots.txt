@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kasgd.vercel.app/sitemap.xml
+Sitemap: https://kasgd.ogfkenya.org/sitemap.xml

@@ -13,6 +13,20 @@ const contentTypes = {
   '.svg': 'image/svg+xml',
 };
 
+const pageRoutes = {
+  '/home': '/index.html',
+  '/about': '/about.html',
+  '/programs': '/programs.html',
+  '/approach': '/approach.html',
+  '/governance': '/governance.html',
+  '/rights': '/rights.html',
+  '/health': '/health.html',
+  '/advocacy': '/advocacy.html',
+  '/membership': '/membership.html',
+  '/partners': '/partners.html',
+  '/contact': '/contact.html',
+};
+
 function sendText(response, status, message) {
   response.writeHead(status, { 'Content-Type': 'text/plain; charset=utf-8' });
   response.end(message);
@@ -34,6 +48,7 @@ const server = http.createServer(async (request, response) => {
   }
 
   if (pathname === '/') pathname = '/index.html';
+  else if (pageRoutes[pathname]) pathname = pageRoutes[pathname];
 
   const filePath = path.resolve(root, `.${pathname}`);
   const isInsideRoot = process.platform === 'win32'
