@@ -100,6 +100,8 @@ const heroLabels = [
   'Kenya · Community · Solidarity',
   'Care · Wellbeing · Belonging',
   'Rights · Justice · Equality',
+  'Community · Dialogue · Solidarity',
+  'Learning · Leadership · Inclusion',
 ];
 
 if (heroSlides.length > 1) {
